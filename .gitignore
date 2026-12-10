@@ -1,0 +1,15 @@
+# Laravel dependencies & build artifacts
+/app/vendor/
+/app/node_modules/
+/app/public/hot
+/app/public/storage
+/app/storage/*.key
+/app/storage/app/private/backups/*.json
+/app/.env
+/app/.env.backup
+/app/.phpunit.result.cache
+/app/database/database.sqlite
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
